@@ -1,1 +1,2 @@
-Bước 1: 
+Bước 1: Gỡ thư viện cũ
+`npm remove @xdp/q-ui`
